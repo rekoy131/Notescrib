@@ -7,7 +7,7 @@
 **Prywatny asystent nauki na iPhone'a: zamienia wykłady, korepetycje i notatki głosowe w uporządkowane notatki Markdown — bez przechowywania nagrań i bez własnego serwera.**
 
 [![Dodaj do AltStore](https://img.shields.io/badge/Dodaj%20do-AltStore-6366F1?style=for-the-badge)](https://rekoy131.github.io/Notescrib/?app=altstore)
-[![Dodaj do SideStore](https://img.shields.io/badge/Dodaj%20do-SideStore-2563EB?style=for-the-badge)](https://rekoy131.github.io/Notescrib/?app=sidestore)
+[![Dodaj do SideStore](https://img.shields.io/badge/Dodaj%20do-SideStore-2563EB?style=for-the-badge)](https://rekoy131.github.io/Notescrib/?app=sidestore)<br>
 ![iOS 17+](https://img.shields.io/badge/iOS-17%2B-000000?style=flat-square&logo=apple)
 ![Privacy by Design](https://img.shields.io/badge/Prywatno%C5%9B%C4%87-100%25%20lokalnie-22C55E?style=flat-square)
 ![Zero Trackers](https://img.shields.io/badge/Trackery%20i%20reklamy-0-10B981?style=flat-square)
