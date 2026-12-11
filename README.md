@@ -6,8 +6,9 @@
 
 **Prywatny asystent nauki na iPhone'a: zamienia wykłady, korepetycje i notatki głosowe w uporządkowane notatki Markdown — bez przechowywania nagrań i bez własnego serwera.**
 
-[![Dodaj do AltStore](https://img.shields.io/badge/Dodaj%20do-AltStore-6366F1?style=for-the-badge)](https://rekoy131.github.io/Notescrib/?app=altstore)
-[![Dodaj do SideStore](https://img.shields.io/badge/Dodaj%20do-SideStore-2563EB?style=for-the-badge)](https://rekoy131.github.io/Notescrib/?app=sidestore)<br>
+[![Dodaj do SideStore](https://img.shields.io/badge/Dodaj%20do-SideStore-2563EB?style=for-the-badge)](https://rekoy131.github.io/Notescrib/?app=sidestore)
+[![Dodaj do AltStore Classic](https://img.shields.io/badge/Dodaj%20do-AltStore%20Classic-6366F1?style=for-the-badge)](https://rekoy131.github.io/Notescrib/?app=altstore)<br>
+<sub>Wymaga <b>SideStore</b> lub <b>AltStore Classic</b> (nie działa w unijnym AltStore PAL)</sub><br><br>
 ![iOS 17+](https://img.shields.io/badge/iOS-17%2B-000000?style=flat-square&logo=apple)
 ![Privacy by Design](https://img.shields.io/badge/Prywatno%C5%9B%C4%87-100%25%20lokalnie-22C55E?style=flat-square)
 ![Zero Trackers](https://img.shields.io/badge/Trackery%20i%20reklamy-0-10B981?style=flat-square)
@@ -28,7 +29,10 @@
 
 ## Jak zacząć w 3 minuty
 
-1. **Zainstaluj aplikację na iPhonie (iOS 17+):** pobierz najnowszy plik `.ipa` z zakładki **Releases** i zainstaluj go np. przez **AltStore** lub **SideStore** (aktualizacje możesz później sprawdzać bezpośrednio w *Ustawienia → Aktualizacje*).
+1. **Zainstaluj aplikację na iPhonie (iOS 17+):**
+   - **Przez źródło (zalecane):** kliknij **Dodaj do SideStore** lub **Dodaj do AltStore Classic** na górze strony (albo wklej ręcznie link `https://raw.githubusercontent.com/rekoy131/Notescrib/main/source.json` w zakładce *Sources → +*).
+   - **Ręcznie przez plik `.ipa`:** pobierz najnowszą wersję z zakładki **Releases** i zainstaluj ją przez **SideStore** lub **AltStore Classic** (aktualizacje możesz później sprawdzać bezpośrednio w *Ustawienia → Aktualizacje*).
+   - *Uwaga dla użytkowników z UE:* aplikacja nie działa w **AltStore PAL**. Jeśli masz na telefonie AltStore PAL, przycisk AltStore może otworzyć złą wersję sklepu — skorzystaj wtedy z **SideStore** albo skopiuj link ręcznie do **AltStore Classic**.
 2. **Zaakceptuj dokumenty przy pierwszym uruchomieniu:** zapoznaj się z [**Regulaminem**](Regulamin.md) oraz [**Polityką Prywatności**](PolitykaPrywatnosci.md) (osoby poniżej 16. roku życia mogą korzystać z aplikacji wyłącznie za wiedzą i zgodą rodzica lub opiekuna prawnego).
 3. **Dodaj własne klucze API (w Ustawienia → AI i klucze API):**
    - **Groq API Key** — do szybkiej transkrypcji mowy po polsku ([console.groq.com](https://console.groq.com)).
