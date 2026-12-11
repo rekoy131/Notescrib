@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Notescrib — AltStore / SideStore</title>
+  <title>Notescrib — SideStore / AltStore Classic</title>
   <style>
     body {
       margin: 0;
@@ -19,7 +19,7 @@
     }
     .card {
       width: 100%;
-      max-width: 380px;
+      max-width: 390px;
       background: #181b24;
       border: 1px solid #262a38;
       border-radius: 24px;
@@ -55,18 +55,32 @@
       cursor: pointer;
       box-sizing: border-box;
     }
-    .btn-altstore {
-      background: #6366f1;
-      color: #ffffff;
-    }
     .btn-sidestore {
       background: #2563eb;
+      color: #ffffff;
+    }
+    .btn-altstore {
+      background: #6366f1;
       color: #ffffff;
     }
     .btn-copy {
       background: #262a38;
       color: #e5e7eb;
       margin-bottom: 0;
+    }
+    .note {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      color: #fcd34d;
+      font-size: 12.5px;
+      line-height: 1.45;
+      text-align: left;
+    }
+    .note strong {
+      color: #fde68a;
     }
   </style>
 </head>
@@ -76,25 +90,29 @@
     <h1>Notescrib</h1>
     <p>Wybierz aplikację na iPhonie, aby dodać oficjalne źródło z automatycznymi aktualizacjami.</p>
 
-    <a class="btn btn-altstore" id="altstoreLink" href="altstore://source?url=https://raw.githubusercontent.com/rekoy131/Notescrib/main/source.json">
-      Dodaj do AltStore
-    </a>
     <a class="btn btn-sidestore" id="sidestoreLink" href="sidestore://source?url=https://raw.githubusercontent.com/rekoy131/Notescrib/main/source.json">
-      Dodaj do SideStore
+      Dodaj do SideStore (zalecane)
+    </a>
+    <a class="btn btn-altstore" id="altstoreLink" href="altstore://source?url=https://raw.githubusercontent.com/rekoy131/Notescrib/main/source.json">
+      Dodaj do AltStore Classic
     </a>
     <button class="btn btn-copy" id="copyBtn" type="button">
       Skopiuj link do źródła
     </button>
+
+    <div class="note">
+      <strong>Uwaga (UE):</strong> Źródło działa wyłącznie w <strong>SideStore</strong> oraz <strong>AltStore Classic</strong> — nie jest obsługiwane w unijnym <strong>AltStore PAL</strong>. Jeśli masz zainstalowany AltStore PAL, skopiuj link powyżej i dodaj go ręcznie w AltStore Classic (<em>Sources → +</em>) lub skorzystaj z SideStore.
+    </div>
   </div>
 
   <script>
     const sourceUrl = "https://raw.githubusercontent.com/rekoy131/Notescrib/main/source.json";
     const app = new URLSearchParams(window.location.search).get("app");
 
-    if (app === "altstore") {
-      window.location.href = "altstore://source?url=" + sourceUrl;
-    } else if (app === "sidestore") {
+    if (app === "sidestore") {
       window.location.href = "sidestore://source?url=" + sourceUrl;
+    } else if (app === "altstore" || app === "altstore-classic") {
+      window.location.href = "altstore://source?url=" + sourceUrl;
     }
 
     const copyBtn = document.getElementById("copyBtn");
