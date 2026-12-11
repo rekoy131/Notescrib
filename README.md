@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Notescrib/Assets.xcassets/BrandIcon.imageset/BrandIcon.png" alt="notescrib icon" width="128" height="128" style="border-radius: 28px;" />
+<img src="icon.png" alt="notescrib icon" width="128" height="128" style="border-radius: 28px;" />
 
 # notescrib
 
