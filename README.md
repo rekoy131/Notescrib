@@ -27,10 +27,10 @@
 ## Jak zacząć w 3 minuty
 
 1. **Zainstaluj aplikację na iPhonie (iOS 17+):** pobierz najnowszy plik `.ipa` z zakładki **Releases** i zainstaluj go np. przez **AltStore** lub **SideStore** (aktualizacje możesz później sprawdzać bezpośrednio w *Ustawienia → Aktualizacje*).
-2. **Zaakceptuj dokumenty przy pierwszym uruchomieniu:** zapoznaj się z **Regulaminem** oraz **Polityką Prywatności** (osoby poniżej 16. roku życia mogą korzystać z aplikacji wyłącznie za wiedzą i zgodą rodzica lub opiekuna prawnego).
+2. **Zaakceptuj dokumenty przy pierwszym uruchomieniu:** zapoznaj się z [**Regulaminem**](Regulamin.md) oraz [**Polityką Prywatności**](PolitykaPrywatnosci.md) (osoby poniżej 16. roku życia mogą korzystać z aplikacji wyłącznie za wiedzą i zgodą rodzica lub opiekuna prawnego).
 3. **Dodaj własne klucze API (w Ustawienia → AI i klucze API):**
-   - **Groq API Key** — do szybkiej transkrypcji mowy po polsku (`console.groq.com`).
-   - **Gemini API Key** — do tworzenia notatek, wzorów i wykrywania terminów (`aistudio.google.com`).
+   - **Groq API Key** — do szybkiej transkrypcji mowy po polsku ([console.groq.com](https://console.groq.com)).
+   - **Gemini API Key** — do tworzenia notatek, wzorów i wykrywania terminów ([aistudio.google.com](https://aistudio.google.com)).
    - *Ważne:* klucze zapisują się wyłącznie w bezpiecznym pęku **iOS Keychain** na Twoim telefonie. Jeśli korzystasz z darmowego planu **Gemini Free Tier**, pamiętaj, że Google może używać przesyłanych tekstów do ulepszania swoich modeli — nie przesyłaj wtedy danych osobowych ani wrażliwych.
 4. **Nagraj pierwszą lekcję lub dyktuj notatkę:** pamiętaj, aby przed nagrywaniem zajęć uzyskać zgodę nauczyciela lub wykładowcy (w zakładce *Nagrywaj* znajdziesz gotową kartę **„Informacja dla nauczyciela / wykładowcy”**, którą możesz pokazać prowadzącemu).
 
@@ -84,4 +84,4 @@
 - **Google API Limited Use Disclosure:** *notescrib's use and transfer to any other app of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.*
 - **Brak powiązania (Non-affiliation Disclaimer):** notescrib jest niezależnym projektem i nie jest w żaden sposób powiązana, wspierana, sponsorowana ani autoryzowana przez Apple Inc., Google LLC, Groq Inc., GitHub Inc. ani właściciela serwisu Skul.pl. Wszelkie znaki towarowe należą do ich prawowitych właścicieli.
 - **Licencja i wyłączenie gwarancji:** aplikacja udostępniana jest w stanie „takim, w jakim jest” (*as is*) do osobistego, niekomercyjnego użytku edukacyjnego. Twórca nie odpowiada za przerwy w działaniu ani zmiany cenników zewnętrznych dostawców (Groq, Google, Apple, GitHub).
-- **Pełne dokumenty prawne i kontakt:** [Regulamin](Notescrib/Regulamin.md) • [Polityka Prywatności](Notescrib/PolitykaPrywatnosci.md) • Kontakt: `stanislawtarganski131@gmail.com` (Stanisław Targański)
+- **Pełne dokumenty prawne i kontakt:** [Regulamin](Regulamin.md) • [Polityka Prywatności](PolitykaPrywatnosci.md) • Kontakt: [stanislawtarganski131@gmail.com](mailto:stanislawtarganski131@gmail.com) (Stanisław Targański)
