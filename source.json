@@ -1,0 +1,36 @@
+{
+  "name": "notescrib",
+  "identifier": "pl.notescrib.source",
+  "subtitle": "Prywatny asystent nauki na iOS",
+  "website": "https://github.com/rekoy131/Notescrib",
+  "apps": [
+    {
+      "name": "Notescrib",
+      "bundleIdentifier": "pl.notescrib.app",
+      "developerName": "Stanisław Targański",
+      "subtitle": "Notatki z lekcji i wykładów bez przechowywania nagrań",
+      "localizedDescription": "Natywny asystent nauki na iOS 17+ w modelu BYOK (100% lokalnie).",
+      "iconURL": "https://raw.githubusercontent.com/rekoy131/Notescrib/main/Notescrib/icon.png",
+      "tintColor": "#6366F1",
+      "category": "education",
+      "versions": [
+        {
+          "version": "0.32.2",
+          "date": "2026-12-11",
+          "localizedDescription": "Nowy styl ikony aplikacji, karta dla nauczyciela, Regulamin i Polityka Prywatności.",
+          "downloadURL": "https://github.com/rekoy131/Notescrib/releases/download/v0.32.2/notescrib-0.32.2.ipa",
+          "size": 2290000,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Aplikacja nagrywa dźwięk lekcji (za zgodą prowadzącego), aby zamienić go na transkrypcję i notatkę.",
+          "NSCalendarsFullAccessUsageDescription": "Aplikacja odczytuje wybrane wydarzenia przy imporcie planu lekcji oraz zapisuje wykryte sprawdziany i kartkówki w Kalendarzu Apple.",
+          "NSRemindersFullAccessUsageDescription": "Aplikacja zapisuje wykryte prace domowe z terminami w aplikacji Przypomnienia."
+        }
+      }
+    }
+  ]
+}
