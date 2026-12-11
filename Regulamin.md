@@ -1,9 +1,9 @@
-# Regulamin korzystania z aplikacji mobilnej „notescrib”
+# Regulamin korzystania z aplikacji mobilnej „Notescrib”
 
 Twórca: Stanisław Targański • Kontakt: stanislawtarganski131@gmail.com • Data wejścia w życie: 11 grudnia 2026 r. • Wersja aplikacji: 0.30.2 i nowsze
 
 ## § 1. Postanowienia ogólne i definicje
-1. Niniejszy Regulamin określa zasady korzystania z natywnej aplikacji mobilnej notescrib przeznaczonej na system iOS (dalej: „Aplikacja”).
+1. Niniejszy Regulamin określa zasady korzystania z natywnej aplikacji mobilnej Notescrib przeznaczonej na system iOS (dalej: „Aplikacja”).
 2. Twórcą i podmiotem udostępniającym Aplikację jest Stanisław Targański, adres poczty elektronicznej do kontaktu: stanislawtarganski131@gmail.com (dalej: „Twórca”).
 3. Aplikacja jest narzędziem technicznym wspomagającym naukę, umożliwiającym nagrywanie dźwięku, zamianę mowy na tekst (transkrypcję) oraz porządkowanie notatek w formacie Markdown.
 4. Aplikacja działa w architekturze w 100% lokalnej (po stronie urządzenia Użytkownika) w modelu BYOK (Bring Your Own Key). Twórca nie utrzymuje serwera backendowego przetwarzającego treści Użytkownika i nie ma dostępu do nagrań, transkrypcji, notatek, planów lekcji ani kluczy API Użytkownika.
@@ -44,11 +44,11 @@ Twórca: Stanisław Targański • Kontakt: stanislawtarganski131@gmail.com • 
 3. Żadne z postanowień niniejszego Regulaminu nie wyłącza ani nie ogranicza praw przysługujących Użytkownikowi będącemu konsumentem na mocy bezwzględnie obowiązujących przepisów prawa polskiego i prawa Unii Europejskiej.
 
 ## § 8. Brak powiązania (Non-affiliation Disclaimer)
-Aplikacja notescrib jest niezależnym projektem i nie jest w żaden sposób powiązana, wspierana, sponsorowana ani autoryzowana przez Apple Inc., Google LLC, Groq Inc., GitHub Inc. ani właściciela serwisu Skul.pl. Wszelkie nazwy produktów i znaki towarowe należą do ich prawowitych właścicieli.
+Aplikacja Notescrib jest niezależnym projektem i nie jest w żaden sposób powiązana, wspierana, sponsorowana ani autoryzowana przez Apple Inc., Google LLC, Groq Inc., GitHub Inc. ani właściciela serwisu Skul.pl. Wszelkie nazwy produktów i znaki towarowe należą do ich prawowitych właścicieli.
 
 ## § 9. Reklamacje, zmiany Regulaminu i postanowienia końcowe
 1. Uwagi techniczne i reklamacje dotyczące działania Aplikacji można zgłaszać drogą elektroniczną na adres: stanislawtarganski131@gmail.com. Twórca rozpatruje zgłoszenia w terminie do 14 dni.
 2. Twórca zastrzega sobie prawo do zmiany niniejszego Regulaminu z ważnych przyczyn (w szczególności w przypadku zmian prawnych, technicznych lub wprowadzenia nowych funkcji). O istotnych zmianach Użytkownik zostanie poinformowany w Aplikacji.
 3. Prawem właściwym dla niniejszego Regulaminu jest prawo polskie.
 
-Twórca aplikacji notescrib: Stanisław Targański • Kontakt: stanislawtarganski131@gmail.com
+Twórca aplikacji Notescrib: Stanisław Targański • Kontakt: stanislawtarganski131@gmail.com
