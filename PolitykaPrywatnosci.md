@@ -1,9 +1,9 @@
-# Polityka Prywatności aplikacji mobilnej „notescrib”
+# Polityka Prywatności aplikacji mobilnej „Notescrib”
 
 Twórca / Administrator kontaktu: Stanisław Targański • Kontakt: stanislawtarganski131@gmail.com • Data wejścia w życie: 11 grudnia 2026 r. • Wersja aplikacji: 0.30.2 i nowsze
 
 ## § 1. Zasada naczelna: brak własnego serwera i brak zbierania danych
-1. Twórcą aplikacji mobilnej notescrib (dalej: „Aplikacja”) jest Stanisław Targański, kontakt e-mail: stanislawtarganski131@gmail.com (dalej: „Twórca”).
+1. Twórcą aplikacji mobilnej Notescrib (dalej: „Aplikacja”) jest Stanisław Targański, kontakt e-mail: stanislawtarganski131@gmail.com (dalej: „Twórca”).
 2. Aplikacja została zaprojektowana w duchu Privacy by Design w architekturze w 100% lokalnej (client-side / model BYOK). Twórca nie utrzymuje żadnego własnego serwera backendowego i nie zbiera, nie przechowuje, nie odczytuje ani nie sprzedaje żadnych nagrań audio, transkrypcji, notatek, planów lekcji, kluczy API ani danych osobowych Użytkowników.
 3. Aplikacja ma zero zewnętrznych zależności analitycznych i reklamowych: nie zawiera Google Analytics, Firebase, Meta SDK, żadnych trackerów ani nie odczytuje identyfikatora reklamowego IDFA.
 4. W odniesieniu do danych przechowywanych lokalnie na urządzeniu Użytkownika oraz przesyłanych bezpośrednio do wybranych przez niego dostawców (Groq, Google) Twórca nie pełni roli administratora danych osobowych ani podmiotu przetwarzającego w rozumieniu RODO.
@@ -29,10 +29,10 @@ Cała komunikacja sieciowa odbywa się bezpośrednio z urządzenia Użytkownika 
 6. **GitHub Inc. (opcjonalne sprawdzanie aktualizacji):** Aplikacja może sprawdzać dostępność nowych wersji (`api.github.com`) raz na 6 godzin lub ręcznie. Nie wysyła żadnych danych osobowych Użytkownika (jedynie standardowe zapytanie HTTPS i opcjonalny token odczytu). Funkcję można wyłączyć w Ustawieniach.
 
 ## § 4. Zgodność z Google API Services User Data Policy (Limited Use)
-Korzystanie przez aplikację notescrib z informacji otrzymanych z interfejsów Google API oraz ich przekazywanie do innych aplikacji jest w pełni zgodne z polityką Google API Services User Data Policy, w tym z wymogami ograniczonego użycia (Limited Use requirements). Dane z Google API służą wyłącznie do świadczenia funkcji widocznych dla Użytkownika na jego urządzeniu i nigdy nie są sprzedawane, wykorzystywane w celach reklamowych ani przekazywane do trenowania uogólnionych modeli sztucznej inteligencji.
+Korzystanie przez aplikację Notescrib z informacji otrzymanych z interfejsów Google API oraz ich przekazywanie do innych aplikacji jest w pełni zgodne z polityką Google API Services User Data Policy, w tym z wymogami ograniczonego użycia (Limited Use requirements). Dane z Google API służą wyłącznie do świadczenia funkcji widocznych dla Użytkownika na jego urządzeniu i nigdy nie są sprzedawane, wykorzystywane w celach reklamowych ani przekazywane do trenowania uogólnionych modeli sztucznej inteligencji.
 
 **Google API Limited Use Disclosure (wymagane przez Google OAuth Verification):**
-notescrib's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy (https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+Notescrib's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy (https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
 ## § 5. Prywatność osób małoletnich
 Aplikacja nie zbiera danych osobowych na rzecz Twórcy. Ze względu na korzystanie z zewnętrznych usług AI i chmury, osoby poniżej 16. roku życia mogą korzystać z Aplikacji wyłącznie za wiedzą i zgodą rodzica lub opiekuna prawnego.
@@ -46,6 +46,6 @@ Aplikacja nie zbiera danych osobowych na rzecz Twórcy. Ze względu na korzystan
 W obecnej wersji (0.30.2) Aplikacja nie zbiera żadnych danych diagnostycznych ani analitycznych (zgodnie z deklaracją App Store: Data Not Collected). Jeśli w przyszłych wersjach Twórca wprowadzi anonimowe raporty awarii (bez treści notatek i kluczy API), opcjonalną telemetrię produktową (wymagającą odrębnej zgody opt-in w Ustawieniach) lub płatny plan subskrypcyjny z własnym serwerem, niniejsza Polityka Prywatności zostanie zaktualizowana przed uruchomieniem tych funkcji, a Użytkownik zostanie o tym wyraźnie poinformowany.
 
 ## § 8. Zmiany Polityki Prywatności
-Twórca może aktualizować niniejszą Politykę w przypadku zmian technicznych w Aplikacji lub zmian przepisów prawa. Aktualna wersja Polityki Prywatności jest zawsze dostępna w Aplikacji (ekran „O aplikacji”) oraz na oficjalnej stronie internetowej projektu notescrib.
+Twórca może aktualizować niniejszą Politykę w przypadku zmian technicznych w Aplikacji lub zmian przepisów prawa. Aktualna wersja Polityki Prywatności jest zawsze dostępna w Aplikacji (ekran „O aplikacji”) oraz na oficjalnej stronie internetowej projektu Notescrib.
 
-Twórca aplikacji notescrib: Stanisław Targański • Kontakt: stanislawtarganski131@gmail.com
+Twórca aplikacji Notescrib: Stanisław Targański • Kontakt: stanislawtarganski131@gmail.com
