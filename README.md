@@ -93,3 +93,30 @@
 - **Pełne dokumenty prawne i kontakt:** [Regulamin](Regulamin.md) • [Polityka Prywatności](PolitykaPrywatnosci.md) • Kontakt: [stanislawtarganski131@gmail.com](mailto:stanislawtarganski131@gmail.com) (Stanisław Targański)
 
 ## Feedback --> https://forms.gle/ECpa2JawRMq6Xufy5
+
+Copyright (c) 2026 Stanisław Targański. Wszelkie prawa zastrzeżone.
+
+LICENCJA UŻYTKOWNIKA KOŃCOWEGO — NOTESCRIB
+
+1. Własność projektu
+Aplikacja Notescrib, jej pliki instalacyjne, grafika, ikona, układ, teksty oraz powiązane pliki w tym repozytorium stanowią wyłączną własność autora (Stanisław Targański) i są chronione prawem autorskim.
+
+2. Na co ta licencja pozwala
+Autor udziela bezpłatnej, niewyłącznej zgody wyłącznie na pobieranie, instalowanie i korzystanie z aplikacji Notescrib na własny, prywatny i niekomercyjny użytek edukacyjny.
+
+3. Czego NIE wolno robić bez pisemnej zgody autora
+- Kopiować, modyfikować ani tworzyć przeróbek aplikacji lub plików z tego repozytorium.
+- Rozbierać aplikacji na części ani próbować odtwarzać jej wewnętrznego kodu.
+- Sprzedawać aplikacji, pobierać za nią opłat ani wykorzystywać jej w celach komercyjnych.
+- Udostępniać plików aplikacji na innych stronach, serwerach lub w innych sklepach z aplikacjami (dozwolone jest wyłącznie linkowanie do oficjalnego repozytorium projektu).
+- Używać nazwy „Notescrib” ani jej ikony do oznaczania własnych projektów lub produktów.
+
+4. Brak gwarancji
+Aplikacja udostępniana jest w stanie „takim, w jakim jest”, bez jakichkolwiek gwarancji. Korzystanie z niej podlega dodatkowo dokumentom Regulamin.md oraz PolitykaPrywatnosci.md.
+
+---
+
+English summary:
+Copyright (c) 2026 Stanisław Targański. All rights reserved.
+Notescrib is proprietary freeware for personal, non-commercial educational use only. Copying, modifying, reverse engineering, redistributing, selling, or using the app name and branding without explicit written permission from the author is strictly prohibited.
+
