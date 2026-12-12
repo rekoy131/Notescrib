@@ -20,7 +20,7 @@
 
 **Notescrib** to natywna aplikacja na iPhone'a (iOS 17+), zaprojektowana z myślą o prywatności (*Privacy by Design*). Pomaga studentom, uczniom (w tym osobom mającym trudność z jednoczesnym słuchaniem i szybkim notowaniem), uczestnikom korepetycji oraz osobom uczącym się samodzielnie zamieniać wykłady, własne podsumowania głosowe i lekcje (nagrywane za zgodą prowadzącego) w przejrzyste notatki do nauki.
 
-### Dlaczego notescrib szanuje Twoją prywatność?
+### Dlaczego Notescrib szanuje Twoją prywatność?
 - **Nagrania znikają automatycznie:** plik audio jest trwale usuwany z telefonu natychmiast po zamianie mowy na tekst — w aplikacji zostaje wyłącznie czysta notatka tekstowa.
 - **Zero własnych serwerów i zero trackerów:** aplikacja działa lokalnie na Twoim iPhonie w modelu **BYOK** (*Bring Your Own Key*). Twórca nie zbiera, nie widzi i nie przechowuje Twoich nagrań, notatek ani kluczy API.
 - **Pełna kontrola nad chmurą:** opcjonalna kopia na Dysku Google obejmuje wyłącznie pliki utworzone przez samą aplikację, a integracja z Kalendarzem i Zadaniami (Apple oraz Google) działa tylko wtedy, gdy ją włączysz.
