@@ -92,5 +92,4 @@
 - **Licencja i wyłączenie gwarancji:** aplikacja udostępniana jest w stanie „takim, w jakim jest” (*as is*) do osobistego, niekomercyjnego użytku edukacyjnego. Twórca nie odpowiada za przerwy w działaniu ani zmiany cenników zewnętrznych dostawców (Groq, Google, Apple, GitHub).
 - **Pełne dokumenty prawne i kontakt:** [Regulamin](Regulamin.md) • [Polityka Prywatności](PolitykaPrywatnosci.md) • Kontakt: [stanislawtarganski131@gmail.com](mailto:stanislawtarganski131@gmail.com) (Stanisław Targański)
 
----
 ## Feedback --> https://forms.gle/ECpa2JawRMq6Xufy5
