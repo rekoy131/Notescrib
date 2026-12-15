@@ -1,6 +1,6 @@
 # Regulamin korzystania z aplikacji mobilnej „Notescrib”
 
-Twórca: Stanisław Targański • Kontakt: stanislawtarganski131@gmail.com • Data wejścia w życie: 11 grudnia 2026 r. • Wersja aplikacji: 0.30.2 i nowsze
+Twórca: Stanisław Targański • Kontakt: stanislawtarganski131@gmail.com • Data wejścia w życie: 15 grudnia 2026 r. • Wersja aplikacji: 0.32.11 i nowsze
 
 ## § 1. Postanowienia ogólne i definicje
 1. Niniejszy Regulamin określa zasady korzystania z natywnej aplikacji mobilnej Notescrib przeznaczonej na system iOS (dalej: „Aplikacja”).
@@ -28,7 +28,7 @@ Twórca: Stanisław Targański • Kontakt: stanislawtarganski131@gmail.com • 
 4. **Zakazy:** Zabrania się wykorzystywania Aplikacji do: (a) potajemnego nagrywania osób bez ich wiedzy lub pod nieobecność Użytkownika (co może stanowić naruszenie dóbr osobistych lub czyn zabroniony z art. 267 Kodeksu karnego), (b) publicznego rozpowszechniania, udostępniania w internecie lub odsprzedaży nagrań głosu osób trzecich oraz transkrypcji wypowiedzi bez zgody uprawnionych osób, (c) naruszania praw autorskich, praw pokrewnych lub praw do baz danych osób trzecich.
 
 ## § 5. Model BYOK i usługi podmiotów trzecich
-1. Funkcje transkrypcji mowy (Groq Inc.), generowania notatek (Google LLC — Gemini API) oraz opcjonalnej integracji z chmurą (Google Drive, Google Calendar, Google Tasks) i kalendarzem systemowym (Apple EventKit) realizowane są poprzez bezpośrednie połączenie urządzenia Użytkownika z usługami tych dostawców.
+1. Transkrypcja mowy odbywa się w 100% lokalnie na urządzeniu Użytkownika (WhisperKit / CoreML — pliki audio nie opuszczają iPhone'a; wymagane jest jednorazowe pobranie otwartego modelu z Hugging Face). Generowanie i rozszerzanie notatek (Google LLC — Gemini API) oraz opcjonalna integracja z chmurą (Google Drive, Google Calendar, Google Tasks) i kalendarzem systemowym (Apple EventKit) realizowane są poprzez bezpośrednie połączenie urządzenia Użytkownika z usługami tych dostawców.
 2. Korzystanie z kluczy API oraz kont u dostawców zewnętrznych podlega bezpośrednio regulaminom i politykom prywatności tych podmiotów. Użytkownik samodzielnie ponosi ewentualne koszty, opłaty za zużycie tokenów oraz ryzyko przekroczenia limitów zapytań (RPM/TPM/RPD).
 3. **Ważne ostrzeżenie dotyczące darmowego planu Google AI Studio (Free Tier):** Zgodnie z warunkami Google, w darmowym planie Gemini API firma Google zastrzega sobie prawo do wykorzystywania przesyłanych promptów i odpowiedzi do ulepszania swoich modeli, w tym do ich przeglądu przez recenzentów ludzkich. Użytkownik korzystający z darmowego klucza API zobowiązany jest nie przesyłać w nagraniach ani transkrypcjach danych osobowych ani informacji wrażliwych (swoich ani osób trzecich). W planach płatnych (Tier 1+) Google deklaruje niewykorzystywanie danych z API do trenowania modeli.
 4. Wbudowana przeglądarka służąca do zapisywania własnych zakładek z serwisu Skul.pl służy wyłącznie do ręcznego nawigowania przez Użytkownika. Aplikacja nie wykonuje automatycznego scrapingu ani pobierania treści rozwiązań w tle.
@@ -40,11 +40,11 @@ Twórca: Stanisław Targański • Kontakt: stanislawtarganski131@gmail.com • 
 
 ## § 7. Wyłączenie odpowiedzialności
 1. W najszerszym zakresie dozwolonym przez obowiązujące przepisy prawa Aplikacja jest udostępniana w stanie „takim, w jakim jest” (as is) oraz „w miarę dostępności” (as available).
-2. Twórca nie ponosi odpowiedzialności za: (a) przerwy w działaniu, zmiany cenników, zmiany techniczne interfejsów API ani blokady kluczy lub kont po stronie dostawców zewnętrznych (Groq, Google, Apple, GitHub), (b) utratę danych zapisanych lokalnie na urządzeniu Użytkownika (np. wskutek awarii urządzenia, braku kopii zapasowej lub odinstalowania Aplikacji), (c) szkody lub konsekwencje prawne i dyscyplinarne wynikające z naruszenia przez Użytkownika postanowień § 4 lub § 5 Regulaminu.
+2. Twórca nie ponosi odpowiedzialności za: (a) przerwy w działaniu, zmiany cenników, zmiany techniczne interfejsów API ani blokady kluczy lub kont po stronie dostawców zewnętrznych (Google, Apple, GitHub, Hugging Face), (b) utratę danych zapisanych lokalnie na urządzeniu Użytkownika (np. wskutek awarii urządzenia, braku kopii zapasowej lub odinstalowania Aplikacji), (c) szkody lub konsekwencje prawne i dyscyplinarne wynikające z naruszenia przez Użytkownika postanowień § 4 lub § 5 Regulaminu.
 3. Żadne z postanowień niniejszego Regulaminu nie wyłącza ani nie ogranicza praw przysługujących Użytkownikowi będącemu konsumentem na mocy bezwzględnie obowiązujących przepisów prawa polskiego i prawa Unii Europejskiej.
 
 ## § 8. Brak powiązania (Non-affiliation Disclaimer)
-Aplikacja Notescrib jest niezależnym projektem i nie jest w żaden sposób powiązana, wspierana, sponsorowana ani autoryzowana przez Apple Inc., Google LLC, Groq Inc., GitHub Inc. ani właściciela serwisu Skul.pl. Wszelkie nazwy produktów i znaki towarowe należą do ich prawowitych właścicieli.
+Aplikacja Notescrib jest niezależnym projektem i nie jest w żaden sposób powiązana, wspierana, sponsorowana ani autoryzowana przez Apple Inc., Google LLC, GitHub Inc., Hugging Face Inc., Argmax Inc. (WhisperKit) ani właściciela serwisu Skul.pl. Wszelkie nazwy produktów i znaki towarowe należą do ich prawowitych właścicieli.
 
 ## § 9. Reklamacje, zmiany Regulaminu i postanowienia końcowe
 1. Uwagi techniczne i reklamacje dotyczące działania Aplikacji można zgłaszać drogą elektroniczną na adres: stanislawtarganski131@gmail.com. Twórca rozpatruje zgłoszenia w terminie do 14 dni.
