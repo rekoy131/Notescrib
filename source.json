@@ -1,5 +1,5 @@
 {
-  "name": "notescrib",
+  "name": "Notescrib",
   "identifier": "pl.notescrib.source",
   "subtitle": "Prywatny asystent nauki na iOS",
   "website": "https://github.com/rekoy131/Notescrib",
@@ -15,6 +15,15 @@
       "tintColor": "#6366F1",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.32.11",
+          "buildVersion": "77",
+          "date": "2026-12-15",
+          "localizedDescription": "Transkrypcja 100% lokalnie na iPhonie (WhisperKit — bez konta Groq), oszczędny tryb skrócony + przycisk „Rozszerz notatkę” (3 etapy AI), wybór źródła aktualizacji (GitHub / AltStore), eksport anonimowych logów sesji, powiększone kafelki w karcie dla nauczyciela oraz zaktualizowane dokumenty prawne.",
+          "downloadURL": "https://github.com/rekoy131/Notescrib/releases/download/v0.32.11/notescrib-0.32.11.ipa",
+          "size": 3779455,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.32.1",
           "buildVersion": "66",
