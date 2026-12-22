@@ -10,16 +10,25 @@
       "bundleIdentifier": "pl.notescrib.app",
       "developerName": "Stanisław Targański",
       "subtitle": "Notatki z lekcji i wykładów bez przechowywania nagrań",
-      "localizedDescription": "Natywny asystent nauki na iOS 17+ w modelu BYOK (100% lokalnie).",
+      "localizedDescription": "Aplikacja do nauki na iOS 17+ z lokalną transkrypcją na telefonie i porządkowaniem notatek przez AI.",
       "iconURL": "https://raw.githubusercontent.com/rekoy131/Notescrib/main/icon.png",
       "tintColor": "#6366F1",
       "category": "utilities",
       "versions": [
         {
+          "version": "0.33.0",
+          "buildVersion": "96",
+          "date": "2026-12-22",
+          "localizedDescription": "Własny serwer Notescrib API (bez własnego klucza Gemini), plan Notescrib Pro (Stripe), ochrona sesji na 1 aktywnym urządzeniu, zaktualizowane dokumenty prawne oraz poprawki bezpieczeństwa i stabilności.",
+          "downloadURL": "https://github.com/rekoy131/Notescrib/releases/download/v0.33.0/notescrib-0.33.0.ipa",
+          "size": 3947800,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.32.11",
           "buildVersion": "77",
           "date": "2026-12-15",
-          "localizedDescription": "Transkrypcja 100% lokalnie na iPhonie (WhisperKit — bez konta Groq), oszczędny tryb skrócony + przycisk „Rozszerz notatkę” (3 etapy AI), wybór źródła aktualizacji (GitHub / AltStore), eksport anonimowych logów sesji, powiększone kafelki w karcie dla nauczyciela oraz zaktualizowane dokumenty prawne.",
+          "localizedDescription": "Transkrypcja lokalnie na iPhonie (WhisperKit, bez konta Groq), zwięzły tryb skrócony i przycisk „Rozszerz notatkę” (3 sekcje AI), wybór źródła aktualizacji (GitHub / AltStore), eksport anonimowych logów sesji, większe kafelki w karcie dla nauczyciela oraz zaktualizowane dokumenty prawne.",
           "downloadURL": "https://github.com/rekoy131/Notescrib/releases/download/v0.32.11/notescrib-0.32.11.ipa",
           "size": 3779455,
           "minOSVersion": "17.0"
